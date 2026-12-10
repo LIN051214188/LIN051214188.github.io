@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="A personal computer science portfolio and live network-analysis laboratory built for GitHub Pages.">
+  <title>Packet &amp; Process | Personal Network Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Packet and Process home">
+      <span class="brand-mark" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+      <span>PACKET<span class="brand-slash">//</span>PROCESS</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#lab">Network lab</a>
+      <a href="#toolkit">Toolkit</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="theme-toggle" type="button" aria-label="Switch colour theme">
+        <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"></path>
+        </svg>
+        <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20.4 14.4A8.8 8.8 0 0 1 9.6 3.6 8.8 8.8 0 1 0 20.4 14.4Z"></path>
+        </svg>
+      </button>
+      <button class="menu-button" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span>
+        <span class="sr-only">Open navigation</span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+    <a href="#about">About <span>01</span></a>
+    <a href="#work">Work <span>02</span></a>
+    <a href="#lab">Network lab <span>03</span></a>
+    <a href="#toolkit">Toolkit <span>04</span></a>
+  </nav>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-copy" data-reveal>
+        <p class="eyebrow"><span class="pulse-dot"></span> Computer science / network systems</p>
+        <h1>I build systems that move <em>data with purpose.</em></h1>
+        <p class="hero-intro">
+          This is my personal engineering notebook: a place where socket experiments,
+          web technology, and network evidence meet. Every claim is grounded in a
+          reproducible test.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#lab">
+            Enter the network lab
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+          </a>
+          <a class="button button-ghost" href="#work">View selected work</a>
+        </div>
+        <div class="deployment-status">
+          <span class="status-light" aria-hidden="true"></span>
+          <span>Live on GitHub Pages</span>
+          <code data-hostname>waiting for deployment</code>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-reveal>
+        <div class="network-frame">
+          <div class="frame-bar">
+            <span>LIVE_NETWORK</span>
+            <span class="frame-coordinates">51.5°N / 0.1°W</span>
+          </div>
+          <canvas id="network-canvas" aria-label="Animated abstract network visual"></canvas>
+          <div class="packet-card packet-card-a">
+            <span>PROTOCOL</span>
+            <strong>HTTPS</strong>
+            <small>TLS 1.3 / TCP 443</small>
+          </div>
+          <div class="packet-card packet-card-b">
+            <span>DNS</span>
+            <strong data-domain-label>github.io</strong>
+            <small>resolved and verified</small>
+          </div>
+        </div>
+        <p class="visual-caption">Fig. 01 - data in motion, distilled into a web experience.</p>
+      </div>
+    </section>
+
+    <section class="signal-strip" aria-label="Portfolio highlights">
+      <article>
+        <span class="signal-number">03</span>
+        <p>engineering disciplines<br><strong>Networks / Web / Data</strong></p>
+      </article>
+      <article>
+        <span class="signal-number">01</span>
+        <p>public deployment<br><strong>GitHub Pages</strong></p>
+      </article>
+      <article>
+        <span class="signal-number">∞</span>
+        <p>questions worth asking<br><strong>always learning</strong></p>
+      </article>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading" data-reveal>
+        <p class="section-index">01 / PROFILE</p>
+        <h2>Curious about the path beneath the interface.</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-lead" data-reveal>
+          <p>
+            I am a computer science student interested in how reliable experiences are
+            assembled from small, cooperating parts: packets, protocols, processes, and
+            interfaces.
+          </p>
+          <p>
+            My current focus is networking and distributed computing. I enjoy turning
+            technical measurements into clear explanations, whether the evidence is a
+            packet capture, a latency graph, or a browser network trace.
+          </p>
+        </div>
+        <aside class="profile-card" data-reveal>
+          <div class="avatar-orbit" aria-hidden="true">
+            <div class="avatar-core">P<span>//</span>P</div>
+            <span class="orbit-node node-one"></span>
+            <span class="orbit-node node-two"></span>
+            <span class="orbit-node node-three"></span>
+          </div>
+          <div>
+            <p class="profile-label">FOCUS</p>
+            <h3>Networked systems with a human-readable finish.</h3>
+          </div>
+          <dl class="profile-facts">
+            <div><dt>Study</dt><dd>Computer Science</dd></div>
+            <div><dt>Current module</dt><dd>Networking &amp; Distributed Computing</dd></div>
+            <div><dt>Location</dt><dd>Learning across borders</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section work" id="work">
+      <div class="section-heading heading-row" data-reveal>
+        <div>
+          <p class="section-index">02 / SELECTED WORK</p>
+          <h2>Experiments become systems.</h2>
+        </div>
+        <p class="section-note">Three lenses on moving, querying, and presenting data.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-featured" data-reveal>
+          <div class="project-topline"><span>01</span><span>SOCKETS / VIDEO</span></div>
+          <div class="project-visual visual-sockets" aria-hidden="true">
+            <div class="stream-node">TCP</div>
+            <div class="stream-line"><span></span><span></span><span></span><span></span></div>
+            <div class="stream-node node-alt">UDP</div>
+          </div>
+          <div class="project-content">
+            <p class="project-type">Python / Transport protocols</p>
+            <h3>Socket Video Streaming</h3>
+            <p>A measured TCP and UDP video pipeline with frame reassembly, loss injection, and packet-level reasoning.</p>
+            <div class="tag-row"><span>Python</span><span>TCP</span><span>UDP</span><span>Wireshark</span></div>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-topline"><span>02</span><span>WEB / NETWORK</span></div>
+          <div class="project-visual visual-web" aria-hidden="true">
+            <span class="browser-shell"></span>
+            <span class="browser-line line-one"></span>
+            <span class="browser-line line-two"></span>
+            <span class="browser-dot"></span>
+          </div>
+          <div class="project-content">
+            <p class="project-type">HTML / CSS / JavaScript</p>
+            <h3>GitHub Pages Network Lab</h3>
+            <p>This responsive site, combined with DNS, latency, route, TLS, and HTTP header evidence.</p>
+            <div class="tag-row"><span>Responsive</span><span>DNS</span><span>HTTPS</span></div>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-topline"><span>03</span><span>DATA / SCALE</span></div>
+          <div class="project-visual visual-data" aria-hidden="true">
+            <span style="--h:38%"></span><span style="--h:61%"></span><span style="--h:47%"></span>
+            <span style="--h:82%"></span><span style="--h:69%"></span><span style="--h:94%"></span>
+          </div>
+          <div class="project-content">
+            <p class="project-type">Distributed computing</p>
+            <h3>Data at Scale</h3>
+            <p>MapReduce, Hadoop, Spark, and machine-learning workflows documented as reproducible engineering work.</p>
+            <div class="tag-row"><span>MapReduce</span><span>Spark</span><span>MLlib</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section lab" id="lab">
+      <div class="lab-heading" data-reveal>
+        <p class="section-index">03 / LIVE NETWORK LAB</p>
+        <h2>Follow a page from name to pixels.</h2>
+        <p>
+          Open a command below to inspect the real path from this browser to the GitHub
+          Pages deployment. Results are loaded from a verified measurement file.
+        </p>
+      </div>
+
+      <div class="protocol-map" data-reveal aria-label="Network request journey">
+        <article class="protocol-step active" data-protocol="dns">
+          <span>01</span>
+          <div class="protocol-icon">D</div>
+          <h3>DNS</h3>
+          <p>Translate the hostname into a routable address.</p>
+        </article>
+        <div class="protocol-link" aria-hidden="true"><span></span></div>
+        <article class="protocol-step" data-protocol="tcp">
+          <span>02</span>
+          <div class="protocol-icon">T</div>
+          <h3>TCP</h3>
+          <p>Open a reliable connection to the HTTPS service.</p>
+        </article>
+        <div class="protocol-link" aria-hidden="true"><span></span></div>
+        <article class="protocol-step" data-protocol="tls">
+          <span>03</span>
+          <div class="protocol-icon">S</div>
+          <h3>TLS</h3>
+          <p>Negotiate encryption and authenticate the server.</p>
+        </article>
+        <div class="protocol-link" aria-hidden="true"><span></span></div>
+        <article class="protocol-step" data-protocol="http">
+          <span>04</span>
+          <div class="protocol-icon">&lt;/&gt;</div>
+          <h3>HTTP</h3>
+          <p>Request, receive, and render the page assets.</p>
+        </article>
+      </div>
+
+      <div class="terminal-panel" data-reveal>
+        <div class="terminal-titlebar">
+          <div class="terminal-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+          <span>network-evidence.sh</span>
+          <span class="terminal-live"><i></i> verified data</span>
+        </div>
+        <div class="terminal-tabs" role="tablist" aria-label="Network commands">
+          <button role="tab" aria-selected="true" data-command="nslookup">nslookup</button>
+          <button role="tab" aria-selected="false" data-command="ping">ping</button>
+          <button role="tab" aria-selected="false" data-command="tracert">tracert</button>
+          <button role="tab" aria-selected="false" data-command="headers">HTTP headers</button>
+        </div>
+        <div class="terminal-body">
+          <div class="terminal-path"><span>student@network-lab</span>:<span>~/github-pages</span>$ <span id="command-text">nslookup</span></div>
+          <pre id="terminal-output" aria-live="polite">Loading verified network evidence...</pre>
+        </div>
+      </div>
+
+      <div class="evidence-grid">
+        <article class="evidence-card" data-reveal>
+          <span class="evidence-label">DNS RESULT</span>
+          <strong id="evidence-ip">--</strong>
+          <p>Resolved IPv4 address recorded by nslookup.</p>
+        </article>
+        <article class="evidence-card" data-reveal>
+          <span class="evidence-label">ROUND TRIP</span>
+          <strong id="evidence-ping">-- ms</strong>
+          <p>Average ICMP latency across the recorded ping samples.</p>
+        </article>
+        <article class="evidence-card" data-reveal>
+          <span class="evidence-label">ROUTE</span>
+          <strong id="evidence-hops">--</strong>
+          <p>Visible traceroute hops between the client and the page host.</p>
+        </article>
+        <article class="evidence-card accent" data-reveal>
+          <span class="evidence-label">TRANSPORT</span>
+          <strong>HTTPS</strong>
+          <p>Application data protected by TLS over TCP port 443.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section toolkit" id="toolkit">
+      <div class="section-heading" data-reveal>
+        <p class="section-index">04 / TOOLKIT</p>
+        <h2>From first packet to final interface.</h2>
+      </div>
+      <div class="toolkit-grid">
+        <article data-reveal>
+          <span class="tool-number">01</span>
+          <h3>Build</h3>
+          <p>Python, HTML, CSS, JavaScript, Java, and data-processing pipelines.</p>
+          <div class="skill-lines"><span style="--level:92%"></span><span style="--level:84%"></span><span style="--level:76%"></span></div>
+        </article>
+        <article data-reveal>
+          <span class="tool-number">02</span>
+          <h3>Observe</h3>
+          <p>Wireshark, ping, nslookup, traceroute, HTTP headers, and browser tooling.</p>
+          <div class="skill-lines"><span style="--level:88%"></span><span style="--level:91%"></span><span style="--level:79%"></span></div>
+        </article>
+        <article data-reveal>
+          <span class="tool-number">03</span>
+          <h3>Explain</h3>
+          <p>Evidence-led reports that connect implementation choices to observed behaviour.</p>
+          <div class="skill-lines"><span style="--level:94%"></span><span style="--level:86%"></span><span style="--level:90%"></span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing" data-reveal>
+      <p class="section-index">READY FOR THE NEXT REQUEST</p>
+      <h2>Good interfaces begin with a clear understanding of what happens underneath.</h2>
+      <a class="button button-light" href="#home">
+        Back to the top
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"></path></svg>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span>PACKET//PROCESS</span>
+    </div>
+    <p>Built by hand. Measured with care. Published through GitHub Pages.</p>
+    <div class="footer-meta">
+      <span>© <span id="year"></span></span>
+      <span data-hostname>GitHub Pages</span>
+    </div>
+  </footer>
+</body>
+</html>
