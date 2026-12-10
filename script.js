@@ -144,7 +144,8 @@ function fallbackEvidence() {
     domain: window.location.hostname || "github.io",
     ipv4: "Awaiting deployment",
     ping: { average_ms: "--", min_ms: "--", max_ms: "--" },
-    traceroute: ["Awaiting deployment"],
+    traceroute: [],
+    traceroute_hop_count: 0,
     nslookup_text: "Network evidence will be published with the site.",
     ping_text: "Network evidence will be published with the site.",
     tracert_text: "Network evidence will be published with the site.",
@@ -165,7 +166,8 @@ async function loadEvidence() {
     networkEvidence.ping?.average_ms === "--"
       ? "-- ms"
       : `${networkEvidence.ping.average_ms} ms`;
-  document.querySelector("#evidence-hops").textContent = `${networkEvidence.traceroute?.length || "--"}`;
+  document.querySelector("#evidence-hops").textContent =
+    networkEvidence.traceroute_hop_count ?? `${networkEvidence.traceroute?.length || "--"}`;
   document.querySelectorAll("[data-domain-label]").forEach((node) => {
     node.textContent = networkEvidence.domain;
   });
